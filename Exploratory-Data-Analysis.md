@@ -1,0 +1,1 @@
+Home Credit is a company based out in East Europe https://www.homecredit.net/about-us.aspx
